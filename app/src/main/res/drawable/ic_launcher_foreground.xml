@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Open book / notebook background in clean paper white -->
+        <path
+            android:fillColor="#FFF8F6"
+            android:pathData="M8,16 C8,13 10,11 13,11 L33,11 C35,11 36,12 36,14 L36,58 C36,56 34,55 32,55 L13,55 C10,55 8,57 8,60 Z" />
+        <path
+            android:fillColor="#F9F7F2"
+            android:pathData="M64,16 C64,13 62,11 59,11 L39,11 C37,11 36,12 36,14 L36,58 C36,56 38,55 40,55 L59,55 C62,55 64,57 64,60 Z" />
+        <!-- Graph nodes & connections in terracotta and gold -->
+        <!-- Connection lines -->
+        <path
+            android:fillColor="#00000000"
+            android:strokeColor="#9A4121"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:pathData="M22,26 L36,36 L50,24 M36,36 L36,48" />
+        <!-- Node circles -->
+        <path
+            android:fillColor="#BD5B39"
+            android:pathData="M22,22 A4,4 0 1,1 21.99,22 Z" />
+        <path
+            android:fillColor="#D4A373"
+            android:pathData="M50,20 A4,4 0 1,1 49.99,20 Z" />
+        <path
+            android:fillColor="#7DA0B1"
+            android:pathData="M36,32 A5,5 0 1,1 35.99,32 Z" />
+        <path
+            android:fillColor="#BD5B39"
+            android:pathData="M36,44 A4,4 0 1,1 35.99,44 Z" />
+    </group>
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "ResearchInbox",
+  "description": "Minimalist scholarly inbox and topic map for research papers, articles, and knowledge graph curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
